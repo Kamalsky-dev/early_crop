@@ -1,0 +1,143 @@
+[polyFile,polyPath] = uigetfile('*.mat','Select p_2023.mat');
+if isequal(polyFile,0)
+    error('Polygon file not selected.');
+end
+load(fullfile(polyPath,polyFile),'p_2023');
+poly  = p_2023;  clear p_2023;
+imgDir.S2 = "E:\early_crop\common_res\sentinel2_1p25";
+imgDir.S1 = "E:\early_crop\common_res\sentinel1_1p25";
+imgDir.TSX = "E:\early_crop\common_res\terrasar";
+outDir    = "E:\early_crop\common_res\masked";
+
+GLCMfeat = {'Contrast','Dissimilarity','Homogeneity','ASM','Energy',...
+            'Max','Entropy','Mean','Variance','Correlation'};
+S2bands  = {'B01','B02','B03','B04','B05','B06','B07','B08','B08A','B09','B11','B12'};
+S1bands  = {'VV','VH'};
+TSXbands = {'HH'};
+fprintf('\nLoading rasters…\n');
+S2  = loadStack(fullfile(imgDir.S2,  '*.tif*'),  'S2',  S2bands,  GLCMfeat);
+S1  = loadStack(fullfile(imgDir.S1,  '*.tif*'),  'S1',  S1bands,  GLCMfeat);
+TSX = loadStack(fullfile(imgDir.TSX, '*.tif*'),  'TSX', TSXbands, GLCMfeat);
+rasters = [S2, S1, TSX];
+
+Npoly = numel(poly);
+Xc    = {poly.X};
+Yc    = {poly.Y};
+RGB = cat(3, stretchImg(S2(4).data), stretchImg(S2(3).data), stretchImg(S2(2).data));
+VV  = stretchImg(S1(1).data);
+VH  = stretchImg(S1(2).data);
+HH  = stretchImg(TSX(1).data);
+f = figure('Name','Imagery & Crops','Units','normalized','Position',[0.03 0.05 0.9 0.9]);
+t = tiledlayout(f,2,2,'TileSpacing','compact','Padding','compact');
+ax(1) = nexttile; imshow(RGB); title('Sentinel-2 RGB'); hold on;
+ax(2) = nexttile; imshow(VV);  title('S-1 VV');       hold on;
+ax(3) = nexttile; imshow(VH);  title('S-1 VH');       hold on;
+ax(4) = nexttile; imshow(HH);  title('TSX HH');        hold on;
+linkaxes(ax,'xy');
+axisRef = {S2(4).ref, S1(1).ref, S1(2).ref, TSX(1).ref};
+polyH   = gobjects(Npoly,4);
+for i = 1:Npoly
+    rgb = sscanf(poly(i).hex_color(2:end),'%2x%2x%2x',[1 3])/255;
+    for a = 1:4
+        [c,rw] = worldToIntrinsic(axisRef{a}, Xc{i}, Yc{i});
+        polyH(i,a) = plot(ax(a),c,rw,'Color',rgb,'LineWidth',1.1);
+    end
+end
+names = arrayfun(@(i) sprintf('%s (%s)',poly(i).crop_name,poly(i).apia_code), ...
+                 (1:Npoly)','UniformOutput',false);
+T = table(true(Npoly,1), names, 'VariableNames',{'Show','Name'});
+tbl = uitable(f, ...
+    'Data',T, ...
+    'ColumnWidth',{50,200}, ...
+    'ColumnEditable',[true false], ...
+    'Units','normalized', ...
+    'Position',[0.82 0.05 0.16 0.9], ...
+    'CellEditCallback',@(src,evt)onToggle(src,evt,polyH));
+
+btn = uicontrol(f, ...
+    'Style','pushbutton','String','Mask & Save', ...
+    'Units','normalized','FontWeight','bold', ...
+    'Position',[0.05 0.01 0.3 0.045], ...
+    'Callback',@(src,evt)maskSaveFromTable(tbl,poly,rasters,outDir,GLCMfeat));
+uiwait(f);
+
+function onToggle(src,evt,polyH)
+    ii    = evt.Indices(1);
+    vis   = src.Data.Show(ii);
+    states = {'off','on'};
+    set(polyH(ii,:), 'Visible', states{vis+1});
+end
+
+function maskSaveFromTable(tbl, poly, rasters, outDir, GLCMfeat)
+    sel = find(tbl.Data.Show);
+    if isempty(sel)
+        warndlg('No polygons selected'); return;
+    end
+    wb = waitbar(0,'Masking & saving…');
+    for n = 1:numel(sel)
+        k = sel(n);
+        featNames = {}; featVals = {};
+        for r = 1:numel(rasters)
+            R = rasters(r);
+            [c, rw] = worldToIntrinsic(R.ref, poly(k).X, poly(k).Y);
+            valid   = isfinite(c) & isfinite(rw);
+            mask    = poly2mask(c(valid), rw(valid), ...
+                                R.ref.RasterSize(1), R.ref.RasterSize(2));
+            vals   = double(R.data(mask));
+            if R.isGLCM
+                col = sprintf('%s_%s_%s',R.sensor,R.band,R.feat);
+            else
+                if strcmp(R.sensor,'S2')
+                    col = sprintf('S2_%s',R.band);
+                else
+                    col = sprintf('%s_%s',R.sensor,R.band);
+                end
+            end
+            featNames{end+1} = col;
+            featVals{end+1}  = vals;
+        end
+        L = min(cellfun(@numel,featVals));
+        featVals = cellfun(@(v)v(1:L),featVals,'uni',0);
+        dataTbl = table(featVals{:}, 'VariableNames', featNames);
+        fname = sprintf('%s(%s).mat', poly(k).crop_name, poly(k).apia_code);
+        save(fullfile(outDir, fname), 'dataTbl');
+        waitbar(n/numel(sel), wb, sprintf('Saved %s.mat', poly(k).crop_name));
+    end
+    close(wb); close(gcbf);
+end
+
+function S = loadStack(pattern, sensor, bandList, GLCMfeat)
+    files = dir(pattern); S = struct([]); idx = 0;
+    for f = 1:numel(files)
+        fn = files(f).name; fp = fullfile(files(f).folder,fn);
+        [A,R] = readgeoraster(fp);
+        isGLCM = contains(lower(fn),'glcm'); nb = size(A,3);
+        for b = 1:nb
+            idx = idx + 1;
+            S(idx).sensor  = sensor;
+            S(idx).ref     = R;
+            S(idx).isGLCM  = isGLCM;
+            S(idx).data    = A(:,:,b);
+            if isGLCM
+                pol = regexp(lower(fn),'vv|vh|hh','match','once');
+                if isempty(pol), pol = bandList{1}; end
+                S(idx).band = upper(pol);
+                S(idx).feat = GLCMfeat{b};
+            else
+                if b <= numel(bandList)
+                    S(idx).band = bandList{b};
+                else
+                    S(idx).band = sprintf('Band%02d',b);
+                end
+                S(idx).feat = '';
+            end
+        end
+    end
+end
+
+function I = stretchImg(I)
+    I = double(I);
+    p = prctile(I(:),[1 99]);
+    I = (I - p(1)) / (p(2) - p(1));
+    I(I<0)=0; I(I>1)=1;
+end
