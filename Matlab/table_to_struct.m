@@ -6,10 +6,12 @@
 % 1. USER INPUTS
 %    - inputDir:  Folder containing the .mat files with "dataTbl".
 %    - outputDir: Destination folder for the converted .mat files.
+resolution = "10m";
 
-% Set these paths:
-inputDir  = 'E:\early_crop\common_res\masked';   % e.g., 'E:/early_crop/common_res/masked'
-outputDir = 'E:\early_crop\common_res\masked_struct';  % e.g., 'E:/early_crop/common_res/structs'
+% base folder for this resolution
+baseDir = fullfile("E:","early_crop","common_res", "resolution_" + resolution);
+inputDir = fullfile(baseDir, "masked_" + resolution);
+outputDir = fullfile(baseDir, "masked_struct_" + resolution); 
 
 % Validate and prepare folders
 if ~isfolder(inputDir)

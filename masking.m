@@ -27,11 +27,21 @@ end
 load(fullfile(polyPath,polyFile),'p_2023');
 poly  = p_2023;  clear p_2023;
 
-imgDir.S2  = "E:\early_crop\common_res\sentinel2_1p25";
-imgDir.S1  = "E:\early_crop\common_res\sentinel1_1p25";
-imgDir.TSX = "E:\early_crop\common_res\terrasar";
-outDir     = "E:\early_crop\common_res\masked";
+% change this one value to switch resolution
+resolution = "10m";
 
+% base folder for this resolution
+baseDir = fullfile("E:","early_crop","common_res", "resolution_" + resolution);
+
+% now build your image directories and output directory
+imgDir.S2  = fullfile(baseDir, "sentinel2_" + resolution);
+imgDir.S1  = fullfile(baseDir, "sentinel1_" + resolution);
+imgDir.TSX = fullfile(baseDir, "terrasar_"  + resolution);
+outDir     = fullfile(baseDir, "masked_"    + resolution);
+
+% display to verify
+disp(imgDir)
+disp(['outDir = ', outDir])
 % 2. CONSTANTS -----------------------------------------------------------
 GLCMfeat = {'Contrast','Dissimilarity','Homogeneity','ASM','Energy',...
             'Max','Entropy','Mean','Variance','Correlation'};
@@ -42,8 +52,11 @@ TSXbands = {'HH'};
 % 3. LOAD ALL RASTERS ----------------------------------------------------
 fprintf('\nLoading rasters…\n');
 S2  = loadStack(fullfile(imgDir.S2,  '*.tif*'),  'S2',  S2bands,  GLCMfeat);
+fprintf('Loaded %d rasters for %s\n',numel(S2),'S2');
 S1  = loadStack(fullfile(imgDir.S1,  '*.tif*'),  'S1',  S1bands,  GLCMfeat);
+fprintf('Loaded %d rasters for %s\n',numel(S1),'S1');
 TSX = loadStack(fullfile(imgDir.TSX, '*.tif*'),  'TSX', TSXbands, GLCMfeat);
+fprintf('Loaded %d rasters for %s\n',numel(TSX),'TSX');
 rasters = [S2, S1, TSX];
 
 % 4. COMPUTE LBP TEXTURE IMAGES -----------------------------------------
@@ -209,18 +222,6 @@ function [rasters, lbpImgs] = appendLBPfeatures(rasters)
         rasters(idx).isGLCM = false;
         rasters(idx).isLBP  = true;
     end
-
-    % ----- TerraSAR‑X HH (Commented out)
-    % hhIdx = find(strcmp({rasters.sensor},'TSX') & strcmp({rasters.band},'HH') & ~[rasters.isGLCM]);
-    % if ~isempty(hhIdx)
-    %     lbpHH = calcLBP(rasters(hhIdx).data);
-    %     lbpImgs.HH = lbpHH; % Keep this if you still need the image for other purposes, otherwise remove
-    %     idx = idx + 1;
-    %     rasters(idx) = rasters(hhIdx);
-    %     rasters(idx).data   = lbpHH;
-    %     rasters(idx).isGLCM = false;
-    %     rasters(idx).isLBP  = true;
-    % end
 end
 
 function L = calcLBP(I)

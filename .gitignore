@@ -18,6 +18,7 @@ env/
 # Jupyter Notebook
 .ipynb_checkpoints/
 .spyproject/
+.idea/
 
 # Large Data Files & Folders / Processed Data
 # Ignore specific large files at the root
