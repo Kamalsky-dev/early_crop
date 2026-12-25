@@ -5,7 +5,7 @@
     <sources/>
     <parameters class="com.bc.ceres.binding.dom.XppDomElement">
       <useAdvancedOptions>false</useAdvancedOptions>
-      <file>E:\early_crop\unzipped\dims_op_oc_dfd2_696946496_1\TSX-1.SAR.L1B\TDX1_SAR__MGD_SE___SM_S_SRA_20220706T160850_20220706T160859\TDX1_SAR__MGD_SE___SM_S_SRA_20220706T160850_20220706T160859.xml</file>
+      <file>${input}</file>
       <copyMetadata>true</copyMetadata>
       <bandNames/>
       <pixelRegion>71,0,26429,48189</pixelRegion>
@@ -138,7 +138,7 @@
       <sourceProduct refid="LinearToFromdB"/>
     </sources>
     <parameters class="com.bc.ceres.binding.dom.XppDomElement">
-      <file>E:\early_crop\processed-X\Subset_TDX1_SAR_MGD_SE__SM_S_SRA_20220706T160850_20220706T160859_Cal_Spk_TC_dB.tif</file>
+      <file>${output}</file>
       <formatName>GeoTIFF-BigTIFF</formatName>
     </parameters>
   </node>

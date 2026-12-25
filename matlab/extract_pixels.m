@@ -1,47 +1,31 @@
-%%%  MASK AND EXTRACT PIPELINE  –  Sentinel‑2 | Sentinel‑1 | TerraSAR‑X | **LBP**
-%  Interactively visualise optical & SAR imagery, toggle crop polygons via
-%  a scrollable table and export per‑crop pixel tables (original bands +
-%  GLCM features + **local binary pattern (LBP)**) to *.mat.
+%EXTRACT_PIXELS Cut the pixels of each field out of the satellite images.
+%  Shows the images with the field outlines, lets you tick fields in a table,
+%  and saves one pixel table per ticked field as <crop>(<code>).parquet.
+%  Read the result with: python -m early_crop tables FOLDER --potato ... --other ...
 %
-%  Assumptions ------------------------------------------------------------
-%  • All rasters & polygons are UTM, 1.25 m resolution.
-%  • Polygon file (p_2023.mat) holds ≤ 50 polygons with fields:
-%        X   Y   crop_name   apia_code   hex_color   (NaN‑separated)
-%  • Sentinel‑2 dir:      ONE 12‑band GeoTIFF (L2A, B01…B12).
-%  • Sentinel‑1 dir:      ONE 2‑band GeoTIFF (Band‑1 = VV, Band‑2 = VH).
-%  • TerraSAR‑X dir:      ONE 1‑band GeoTIFF (HH).
-%  • Each dir also has ONE 10‑band GLCM stack (filename contains ‘glcm’).
-%
-%  Output -----------------------------------------------------------------
-%      One <crop_name>.mat per SELECTED polygon containing a MATLAB table:
-%        S2_B01 … S2_B12 | S1_VV S1_VH | GLCM‑VV(10) GLCM‑VH(10) | TSX_HH |
-%        GLCM‑HH(10) | **S1_VV_LBP S1_VH_LBP TSX_LBP**
-%
-%  Author : <Your Name>   •   Last rev.: <YYYY-MM-DD>
+%  You need, all in UTM and with the same pixel size:
+%    outlines      .mat file with a struct p_2023: X, Y, crop_name, apia_code, hex_color
+%    sentinel2_*   one GeoTIFF with 12 bands (B01 ... B12)
+%    sentinel1_*   one GeoTIFF with 2 bands (VV, VH)
+%    terrasar_*    one GeoTIFF with 1 band (HH)
+%    in each image folder also the 10-band texture file from SNAP, with "glcm" in its name
 
 %% 1. USER INPUTS ---------------------------------------------------------
-[polyFile,polyPath] = uigetfile('*.mat','Select p_2023.mat');
-if isequal(polyFile,0)
-    error('Polygon file not selected.');
+baseDir    = uigetdir(pwd, 'Select the folder with the images');
+resolution = "10m";          % the ending of the folder names
+[polyFile,polyPath] = uigetfile('*.mat','Select the field outlines (p_2023)');
+if isequal(baseDir,0) || isequal(polyFile,0)
+    error('Folder or outlines not selected.');
 end
 load(fullfile(polyPath,polyFile),'p_2023');
 poly  = p_2023;  clear p_2023;
 
-% change this one value to switch resolution
-resolution = "10m";
-
-% base folder for this resolution
-baseDir = fullfile("E:","early_crop","common_res", "resolution_" + resolution);
-
-% now build your image directories and output directory
 imgDir.S2  = fullfile(baseDir, "sentinel2_" + resolution);
 imgDir.S1  = fullfile(baseDir, "sentinel1_" + resolution);
 imgDir.TSX = fullfile(baseDir, "terrasar_"  + resolution);
-outDir     = fullfile(baseDir, "masked_"    + resolution);
+outDir     = fullfile(baseDir, "fields_"    + resolution);
+if ~isfolder(outDir), mkdir(outDir); end
 
-% display to verify
-disp(imgDir)
-disp(['outDir = ', outDir])
 % 2. CONSTANTS -----------------------------------------------------------
 GLCMfeat = {'Contrast','Dissimilarity','Homogeneity','ASM','Energy',...
             'Max','Entropy','Mean','Variance','Correlation'};
@@ -155,12 +139,15 @@ function maskSaveFromTable(tbl, poly, rasters, outDir, GLCMfeat) %#ok<INUSL>
             featNames{end+1} = col; %#ok<AGROW>
             featVals{end+1}  = vals; %#ok<AGROW>
         end
-        L = min(cellfun(@numel,featVals));
-        featVals = cellfun(@(v)v(1:L),featVals,'uni',0);
+        % Every image must give the same pixels. Cutting the columns to equal
+        % length instead would silently mix up pixels of different places.
+        if numel(unique(cellfun(@numel,featVals))) > 1
+            error('The images do not share one grid. Resample them first (resample_image.m).');
+        end
         dataTbl = table(featVals{:}, 'VariableNames', featNames);
-        fname = sprintf('%s(%s).mat', poly(k).crop_name, poly(k).apia_code);
-        save(fullfile(outDir, fname), 'dataTbl');
-        waitbar(n/numel(sel), wb, sprintf('Saved %s.mat', poly(k).crop_name));
+        fname = sprintf('%s(%s).parquet', poly(k).crop_name, poly(k).apia_code);
+        parquetwrite(fullfile(outDir, fname), dataTbl);
+        waitbar(n/numel(sel), wb, sprintf('Saved %s', poly(k).crop_name));
     end
     close(wb); close(gcbf);
 end
@@ -197,30 +184,14 @@ end
 
 function [rasters, lbpImgs] = appendLBPfeatures(rasters)
     lbpImgs = struct();
-    idx = numel(rasters);
-
-    % ----- Sentinel‑1 VV
-    vvIdx = find(strcmp({rasters.sensor},'S1') & strcmp({rasters.band},'VV') & ~[rasters.isGLCM]);
-    if ~isempty(vvIdx)
-        lbpVV = calcLBP(rasters(vvIdx).data);
-        lbpImgs.VV = lbpVV;
-        idx = idx + 1;
-        rasters(idx) = rasters(vvIdx); % duplicate metadata
-        rasters(idx).data   = lbpVV;
-        rasters(idx).isGLCM = false;
-        rasters(idx).isLBP  = true;
-    end
-
-    % ----- Sentinel‑1 VH
-    vhIdx = find(strcmp({rasters.sensor},'S1') & strcmp({rasters.band},'VH') & ~[rasters.isGLCM]);
-    if ~isempty(vhIdx)
-        lbpVH = calcLBP(rasters(vhIdx).data);
-        lbpImgs.VH = lbpVH;
-        idx = idx + 1;
-        rasters(idx) = rasters(vhIdx);
-        rasters(idx).data   = lbpVH;
-        rasters(idx).isGLCM = false;
-        rasters(idx).isLBP  = true;
+    for band = ["VV" "VH" "HH"]
+        k = find(strcmp({rasters.band},band) & ~[rasters.isGLCM] & ~[rasters.isLBP], 1);
+        if isempty(k), continue; end
+        lbp       = rasters(k);          % same place, band and sensor
+        lbp.data  = calcLBP(rasters(k).data);
+        lbp.isLBP = true;
+        rasters(end+1) = lbp; %#ok<AGROW>
+        lbpImgs.(band) = lbp.data;
     end
 end
 

@@ -1,0 +1,739 @@
+field,year,crop,potato,pixels,chance,test
+2020-01,2020,1,False,200,0.0,random pixels
+2020-02,2020,1,False,200,0.0,random pixels
+2020-03,2020,1,False,200,0.0,random pixels
+2020-04,2020,1,False,200,0.0,random pixels
+2020-05,2020,1,False,200,0.0001,random pixels
+2020-06,2020,1,False,200,0.0004,random pixels
+2020-07,2020,1,False,200,0.0001,random pixels
+2020-08,2020,1,False,200,0.0,random pixels
+2020-09,2020,1,False,171,0.0,random pixels
+2020-10,2020,1,False,198,0.0228,random pixels
+2020-11,2020,1,False,200,0.0,random pixels
+2020-12,2020,1,False,200,0.0,random pixels
+2020-13,2020,1,False,200,0.0,random pixels
+2020-14,2020,2,False,200,0.0003,random pixels
+2020-15,2020,2,False,200,0.0003,random pixels
+2020-16,2020,2,False,200,0.0,random pixels
+2020-17,2020,2,False,200,0.0014,random pixels
+2020-18,2020,2,False,138,0.0014,random pixels
+2020-19,2020,2,False,200,0.0023,random pixels
+2020-20,2020,2,False,200,0.0,random pixels
+2020-21,2020,2,False,200,0.0015,random pixels
+2020-22,2020,6,True,200,0.7252,random pixels
+2020-23,2020,6,True,76,0.8621,random pixels
+2020-24,2020,9,False,200,0.0222,random pixels
+2020-25,2020,9,False,200,0.014,random pixels
+2020-26,2020,9,False,200,0.135,random pixels
+2020-27,2020,9,False,200,0.03,random pixels
+2020-28,2020,9,False,34,0.0257,random pixels
+2020-29,2020,10,False,200,0.0006,random pixels
+2020-30,2020,10,False,74,0.0002,random pixels
+2020-31,2020,12,False,200,0.0004,random pixels
+2020-32,2020,12,False,200,0.0013,random pixels
+2020-33,2020,12,False,198,0.0001,random pixels
+2020-34,2020,12,False,200,0.0037,random pixels
+2020-35,2020,13,False,200,0.0285,random pixels
+2020-36,2020,13,False,200,0.031,random pixels
+2020-37,2020,13,False,200,0.0271,random pixels
+2020-38,2020,13,False,200,0.0099,random pixels
+2020-39,2020,13,False,200,0.0339,random pixels
+2020-40,2020,13,False,200,0.0389,random pixels
+2020-41,2020,14,False,200,0.052,random pixels
+2020-42,2020,14,False,200,0.0084,random pixels
+2020-43,2020,14,False,200,0.0349,random pixels
+2020-44,2020,14,False,200,0.1167,random pixels
+2020-45,2020,15,False,200,0.0,random pixels
+2020-46,2020,15,False,200,0.0,random pixels
+2020-47,2020,15,False,200,0.0002,random pixels
+2020-48,2020,15,False,161,0.0,random pixels
+2020-49,2020,15,False,200,0.0,random pixels
+2020-50,2020,15,False,200,0.0002,random pixels
+2020-51,2020,16,False,200,0.0203,random pixels
+2021-01,2021,1,False,200,0.0,random pixels
+2021-02,2021,1,False,161,0.0775,random pixels
+2021-03,2021,1,False,200,0.0,random pixels
+2021-04,2021,1,False,200,0.0,random pixels
+2021-05,2021,2,False,200,0.0241,random pixels
+2021-06,2021,2,False,200,0.0662,random pixels
+2021-07,2021,2,False,200,0.0016,random pixels
+2021-08,2021,2,False,200,0.0463,random pixels
+2021-09,2021,2,False,200,0.0027,random pixels
+2021-10,2021,2,False,200,0.0812,random pixels
+2021-11,2021,2,False,138,0.0144,random pixels
+2021-12,2021,2,False,200,0.0169,random pixels
+2021-13,2021,2,False,34,0.0743,random pixels
+2021-14,2021,3,False,200,0.0046,random pixels
+2021-15,2021,3,False,200,0.0001,random pixels
+2021-16,2021,3,False,200,0.0095,random pixels
+2021-17,2021,3,False,200,0.0084,random pixels
+2021-18,2021,3,False,200,0.0388,random pixels
+2021-19,2021,3,False,200,0.0674,random pixels
+2021-20,2021,3,False,200,0.0784,random pixels
+2021-21,2021,4,False,200,0.0047,random pixels
+2021-22,2021,5,True,128,0.7357,random pixels
+2021-23,2021,5,True,48,0.5146,random pixels
+2021-24,2021,9,False,200,0.0048,random pixels
+2021-25,2021,9,False,200,0.0477,random pixels
+2021-26,2021,9,False,200,0.0752,random pixels
+2021-27,2021,9,False,171,0.1442,random pixels
+2021-28,2021,9,False,198,0.1369,random pixels
+2021-29,2021,9,False,200,0.0194,random pixels
+2021-30,2021,9,False,200,0.1109,random pixels
+2021-31,2021,9,False,200,0.0408,random pixels
+2021-32,2021,10,False,200,0.0,random pixels
+2021-33,2021,10,False,74,0.0,random pixels
+2021-34,2021,11,False,200,0.0746,random pixels
+2021-35,2021,12,False,200,0.0,random pixels
+2021-36,2021,12,False,200,0.0,random pixels
+2021-37,2021,12,False,198,0.0,random pixels
+2021-38,2021,12,False,200,0.0,random pixels
+2021-39,2021,13,False,200,0.0141,random pixels
+2021-40,2021,13,False,200,0.0091,random pixels
+2021-41,2021,13,False,200,0.0393,random pixels
+2021-42,2021,13,False,200,0.0019,random pixels
+2021-43,2021,13,False,200,0.0478,random pixels
+2021-44,2021,13,False,200,0.0139,random pixels
+2021-45,2021,13,False,200,0.007,random pixels
+2021-46,2021,15,False,200,0.0,random pixels
+2021-47,2021,15,False,200,0.0,random pixels
+2021-48,2021,15,False,200,0.0,random pixels
+2021-49,2021,15,False,200,0.0012,random pixels
+2021-50,2021,16,False,200,0.0,random pixels
+2021-51,2021,16,False,200,0.0,random pixels
+2021-52,2021,16,False,200,0.001,random pixels
+2021-53,2021,16,False,200,0.0058,random pixels
+2022-01,2022,1,False,200,0.0,random pixels
+2022-02,2022,1,False,200,0.0,random pixels
+2022-03,2022,1,False,200,0.0,random pixels
+2022-04,2022,1,False,200,0.0,random pixels
+2022-05,2022,1,False,161,0.0,random pixels
+2022-06,2022,1,False,200,0.0,random pixels
+2022-07,2022,1,False,200,0.0004,random pixels
+2022-08,2022,1,False,138,0.0,random pixels
+2022-09,2022,2,False,200,0.0001,random pixels
+2022-10,2022,3,False,200,0.0003,random pixels
+2022-11,2022,3,False,200,0.0132,random pixels
+2022-12,2022,3,False,200,0.0283,random pixels
+2022-13,2022,3,False,200,0.0142,random pixels
+2022-14,2022,3,False,200,0.009,random pixels
+2022-15,2022,3,False,200,0.0127,random pixels
+2022-16,2022,3,False,200,0.0099,random pixels
+2022-17,2022,3,False,200,0.054,random pixels
+2022-18,2022,3,False,200,0.0367,random pixels
+2022-19,2022,4,False,200,0.0037,random pixels
+2022-20,2022,5,True,200,0.6691,random pixels
+2022-21,2022,9,False,200,0.0153,random pixels
+2022-22,2022,9,False,200,0.0139,random pixels
+2022-23,2022,9,False,200,0.0026,random pixels
+2022-24,2022,9,False,200,0.0286,random pixels
+2022-25,2022,10,False,200,0.004,random pixels
+2022-26,2022,10,False,74,0.0,random pixels
+2022-27,2022,11,False,200,0.0271,random pixels
+2022-28,2022,12,False,200,0.0,random pixels
+2022-29,2022,12,False,200,0.0,random pixels
+2022-30,2022,12,False,198,0.0001,random pixels
+2022-31,2022,12,False,200,0.0,random pixels
+2022-32,2022,13,False,200,0.007,random pixels
+2022-33,2022,13,False,200,0.0314,random pixels
+2022-34,2022,13,False,200,0.0635,random pixels
+2022-35,2022,13,False,200,0.0057,random pixels
+2022-36,2022,13,False,200,0.0271,random pixels
+2022-37,2022,13,False,200,0.0026,random pixels
+2022-38,2022,13,False,200,0.0402,random pixels
+2022-39,2022,13,False,200,0.002,random pixels
+2022-40,2022,13,False,200,0.0084,random pixels
+2022-41,2022,14,False,200,0.0297,random pixels
+2022-42,2022,14,False,200,0.1044,random pixels
+2022-43,2022,14,False,200,0.031,random pixels
+2022-44,2022,14,False,200,0.0217,random pixels
+2022-45,2022,14,False,34,0.0368,random pixels
+2022-46,2022,15,False,200,0.0,random pixels
+2022-47,2022,15,False,200,0.0,random pixels
+2023-01,2023,1,False,200,0.0,random pixels
+2023-02,2023,1,False,200,0.0,random pixels
+2023-03,2023,1,False,200,0.0,random pixels
+2023-04,2023,2,False,200,0.0,random pixels
+2023-05,2023,2,False,200,0.0,random pixels
+2023-06,2023,2,False,138,0.0,random pixels
+2023-07,2023,2,False,200,0.0,random pixels
+2023-08,2023,2,False,34,0.0,random pixels
+2023-09,2023,3,False,200,0.0222,random pixels
+2023-10,2023,3,False,200,0.1038,random pixels
+2023-11,2023,3,False,200,0.0405,random pixels
+2023-12,2023,3,False,200,0.0768,random pixels
+2023-13,2023,3,False,200,0.0706,random pixels
+2023-14,2023,3,False,200,0.0336,random pixels
+2023-15,2023,3,False,200,0.0132,random pixels
+2023-16,2023,3,False,200,0.1166,random pixels
+2023-17,2023,3,False,200,0.1572,random pixels
+2023-18,2023,3,False,200,0.0729,random pixels
+2023-19,2023,3,False,200,0.0193,random pixels
+2023-20,2023,3,False,200,0.0612,random pixels
+2023-21,2023,3,False,200,0.0568,random pixels
+2023-22,2023,3,False,200,0.1007,random pixels
+2023-23,2023,3,False,200,0.2463,random pixels
+2023-24,2023,3,False,200,0.141,random pixels
+2023-25,2023,3,False,200,0.1061,random pixels
+2023-26,2023,3,False,200,0.1963,random pixels
+2023-27,2023,4,False,200,0.0008,random pixels
+2023-28,2023,4,False,200,0.0005,random pixels
+2023-29,2023,4,False,200,0.0027,random pixels
+2023-30,2023,4,False,200,0.0014,random pixels
+2023-31,2023,4,False,200,0.001,random pixels
+2023-32,2023,5,True,200,0.6672,random pixels
+2023-33,2023,5,True,200,0.7117,random pixels
+2023-34,2023,6,True,200,0.8908,random pixels
+2023-35,2023,7,True,161,0.8705,random pixels
+2023-36,2023,8,True,200,0.8818,random pixels
+2023-37,2023,9,False,200,0.1659,random pixels
+2023-38,2023,9,False,200,0.0777,random pixels
+2023-39,2023,9,False,200,0.2791,random pixels
+2023-40,2023,10,False,200,0.0058,random pixels
+2023-41,2023,10,False,74,0.0003,random pixels
+2023-42,2023,11,False,200,0.0005,random pixels
+2023-43,2023,11,False,200,0.0,random pixels
+2023-44,2023,12,False,200,0.0,random pixels
+2023-45,2023,12,False,200,0.0002,random pixels
+2023-46,2023,12,False,198,0.0005,random pixels
+2023-47,2023,12,False,200,0.0,random pixels
+2024-01,2024,1,False,200,0.0,random pixels
+2024-02,2024,1,False,200,0.0,random pixels
+2024-03,2024,1,False,200,0.0,random pixels
+2024-04,2024,1,False,200,0.0,random pixels
+2024-05,2024,1,False,161,0.0,random pixels
+2024-06,2024,1,False,200,0.0001,random pixels
+2024-07,2024,1,False,200,0.0,random pixels
+2024-08,2024,2,False,200,0.0,random pixels
+2024-09,2024,2,False,200,0.0,random pixels
+2024-10,2024,2,False,200,0.0,random pixels
+2024-11,2024,2,False,200,0.0026,random pixels
+2024-12,2024,3,False,200,0.0024,random pixels
+2024-13,2024,3,False,200,0.0711,random pixels
+2024-14,2024,3,False,200,0.0623,random pixels
+2024-15,2024,3,False,200,0.0689,random pixels
+2024-16,2024,3,False,200,0.0626,random pixels
+2024-17,2024,3,False,138,0.0367,random pixels
+2024-18,2024,3,False,200,0.1031,random pixels
+2024-19,2024,3,False,200,0.0313,random pixels
+2024-20,2024,3,False,34,0.0453,random pixels
+2024-21,2024,3,False,164,0.1884,random pixels
+2024-22,2024,4,False,200,0.0,random pixels
+2024-23,2024,4,False,200,0.0,random pixels
+2024-24,2024,5,True,200,0.8316,random pixels
+2024-25,2024,5,True,200,0.7796,random pixels
+2024-26,2024,5,True,84,0.8715,random pixels
+2024-27,2024,5,True,200,0.6221,random pixels
+2024-28,2024,9,False,200,0.0012,random pixels
+2024-29,2024,9,False,200,0.0027,random pixels
+2024-30,2024,9,False,200,0.0078,random pixels
+2024-31,2024,9,False,200,0.0322,random pixels
+2024-32,2024,9,False,200,0.0034,random pixels
+2024-33,2024,9,False,200,0.002,random pixels
+2024-34,2024,9,False,200,0.0057,random pixels
+2024-35,2024,9,False,200,0.0053,random pixels
+2024-36,2024,10,False,200,0.0,random pixels
+2024-37,2024,10,False,74,0.0,random pixels
+2024-38,2024,11,False,200,0.0025,random pixels
+2024-39,2024,11,False,200,0.1287,random pixels
+2024-40,2024,12,False,200,0.007,random pixels
+2024-41,2024,12,False,200,0.0,random pixels
+2024-42,2024,12,False,198,0.0001,random pixels
+2024-43,2024,12,False,200,0.0,random pixels
+2024-44,2024,16,False,200,0.0,random pixels
+2024-45,2024,16,False,200,0.0,random pixels
+2024-46,2024,16,False,200,0.0,random pixels
+2024-47,2024,16,False,200,0.0004,random pixels
+2024-48,2024,17,False,200,0.0253,random pixels
+2020-01,2020,1,False,200,0.0,whole fields
+2020-02,2020,1,False,200,0.0,whole fields
+2020-03,2020,1,False,200,0.0,whole fields
+2020-04,2020,1,False,200,0.0,whole fields
+2020-05,2020,1,False,200,0.0,whole fields
+2020-06,2020,1,False,200,0.0009,whole fields
+2020-07,2020,1,False,200,0.0001,whole fields
+2020-08,2020,1,False,200,0.0,whole fields
+2020-09,2020,1,False,171,0.0,whole fields
+2020-10,2020,1,False,198,0.0295,whole fields
+2020-11,2020,1,False,200,0.0,whole fields
+2020-12,2020,1,False,200,0.0,whole fields
+2020-13,2020,1,False,200,0.0001,whole fields
+2020-14,2020,2,False,200,0.0004,whole fields
+2020-15,2020,2,False,200,0.0,whole fields
+2020-16,2020,2,False,200,0.0,whole fields
+2020-17,2020,2,False,200,0.0026,whole fields
+2020-18,2020,2,False,138,0.0014,whole fields
+2020-19,2020,2,False,200,0.0032,whole fields
+2020-20,2020,2,False,200,0.0,whole fields
+2020-21,2020,2,False,200,0.002,whole fields
+2020-22,2020,6,True,200,0.1406,whole fields
+2020-23,2020,6,True,76,0.0244,whole fields
+2020-24,2020,9,False,200,0.0582,whole fields
+2020-25,2020,9,False,200,0.0182,whole fields
+2020-26,2020,9,False,200,0.2477,whole fields
+2020-27,2020,9,False,200,0.0665,whole fields
+2020-28,2020,9,False,34,0.0551,whole fields
+2020-29,2020,10,False,200,0.0011,whole fields
+2020-30,2020,10,False,74,0.0003,whole fields
+2020-31,2020,12,False,200,0.0017,whole fields
+2020-32,2020,12,False,200,0.0036,whole fields
+2020-33,2020,12,False,198,0.0002,whole fields
+2020-34,2020,12,False,200,0.0197,whole fields
+2020-35,2020,13,False,200,0.0595,whole fields
+2020-36,2020,13,False,200,0.0172,whole fields
+2020-37,2020,13,False,200,0.0139,whole fields
+2020-38,2020,13,False,200,0.0057,whole fields
+2020-39,2020,13,False,200,0.0548,whole fields
+2020-40,2020,13,False,200,0.0399,whole fields
+2020-41,2020,14,False,200,0.0479,whole fields
+2020-42,2020,14,False,200,0.0177,whole fields
+2020-43,2020,14,False,200,0.0375,whole fields
+2020-44,2020,14,False,200,0.1211,whole fields
+2020-45,2020,15,False,200,0.0,whole fields
+2020-46,2020,15,False,200,0.0,whole fields
+2020-47,2020,15,False,200,0.0,whole fields
+2020-48,2020,15,False,161,0.0,whole fields
+2020-49,2020,15,False,200,0.0,whole fields
+2020-50,2020,15,False,200,0.0002,whole fields
+2020-51,2020,16,False,200,0.0237,whole fields
+2021-01,2021,1,False,200,0.0,whole fields
+2021-02,2021,1,False,161,0.1545,whole fields
+2021-03,2021,1,False,200,0.0,whole fields
+2021-04,2021,1,False,200,0.0,whole fields
+2021-05,2021,2,False,200,0.038,whole fields
+2021-06,2021,2,False,200,0.1568,whole fields
+2021-07,2021,2,False,200,0.005,whole fields
+2021-08,2021,2,False,200,0.0707,whole fields
+2021-09,2021,2,False,200,0.0032,whole fields
+2021-10,2021,2,False,200,0.0931,whole fields
+2021-11,2021,2,False,138,0.0334,whole fields
+2021-12,2021,2,False,200,0.0182,whole fields
+2021-13,2021,2,False,34,0.1254,whole fields
+2021-14,2021,3,False,200,0.0032,whole fields
+2021-15,2021,3,False,200,0.0007,whole fields
+2021-16,2021,3,False,200,0.0098,whole fields
+2021-17,2021,3,False,200,0.0052,whole fields
+2021-18,2021,3,False,200,0.0642,whole fields
+2021-19,2021,3,False,200,0.1192,whole fields
+2021-20,2021,3,False,200,0.1324,whole fields
+2021-21,2021,4,False,200,0.0255,whole fields
+2021-22,2021,5,True,128,0.0009,whole fields
+2021-23,2021,5,True,48,0.0915,whole fields
+2021-24,2021,9,False,200,0.009,whole fields
+2021-25,2021,9,False,200,0.0658,whole fields
+2021-26,2021,9,False,200,0.0115,whole fields
+2021-27,2021,9,False,171,0.2808,whole fields
+2021-28,2021,9,False,198,0.0948,whole fields
+2021-29,2021,9,False,200,0.0279,whole fields
+2021-30,2021,9,False,200,0.1119,whole fields
+2021-31,2021,9,False,200,0.0615,whole fields
+2021-32,2021,10,False,200,0.0,whole fields
+2021-33,2021,10,False,74,0.0,whole fields
+2021-34,2021,11,False,200,0.1104,whole fields
+2021-35,2021,12,False,200,0.0,whole fields
+2021-36,2021,12,False,200,0.0,whole fields
+2021-37,2021,12,False,198,0.0,whole fields
+2021-38,2021,12,False,200,0.0001,whole fields
+2021-39,2021,13,False,200,0.0258,whole fields
+2021-40,2021,13,False,200,0.0016,whole fields
+2021-41,2021,13,False,200,0.0547,whole fields
+2021-42,2021,13,False,200,0.0026,whole fields
+2021-43,2021,13,False,200,0.1004,whole fields
+2021-44,2021,13,False,200,0.0195,whole fields
+2021-45,2021,13,False,200,0.005,whole fields
+2021-46,2021,15,False,200,0.0,whole fields
+2021-47,2021,15,False,200,0.0,whole fields
+2021-48,2021,15,False,200,0.0,whole fields
+2021-49,2021,15,False,200,0.002,whole fields
+2021-50,2021,16,False,200,0.0,whole fields
+2021-51,2021,16,False,200,0.0,whole fields
+2021-52,2021,16,False,200,0.0017,whole fields
+2021-53,2021,16,False,200,0.003,whole fields
+2022-01,2022,1,False,200,0.0,whole fields
+2022-02,2022,1,False,200,0.0,whole fields
+2022-03,2022,1,False,200,0.0,whole fields
+2022-04,2022,1,False,200,0.0,whole fields
+2022-05,2022,1,False,161,0.0,whole fields
+2022-06,2022,1,False,200,0.0,whole fields
+2022-07,2022,1,False,200,0.0004,whole fields
+2022-08,2022,1,False,138,0.0,whole fields
+2022-09,2022,2,False,200,0.0,whole fields
+2022-10,2022,3,False,200,0.0005,whole fields
+2022-11,2022,3,False,200,0.0175,whole fields
+2022-12,2022,3,False,200,0.0922,whole fields
+2022-13,2022,3,False,200,0.016,whole fields
+2022-14,2022,3,False,200,0.0122,whole fields
+2022-15,2022,3,False,200,0.0288,whole fields
+2022-16,2022,3,False,200,0.0019,whole fields
+2022-17,2022,3,False,200,0.086,whole fields
+2022-18,2022,3,False,200,0.0538,whole fields
+2022-19,2022,4,False,200,0.0087,whole fields
+2022-20,2022,5,True,200,0.1456,whole fields
+2022-21,2022,9,False,200,0.025,whole fields
+2022-22,2022,9,False,200,0.0228,whole fields
+2022-23,2022,9,False,200,0.0038,whole fields
+2022-24,2022,9,False,200,0.0706,whole fields
+2022-25,2022,10,False,200,0.0034,whole fields
+2022-26,2022,10,False,74,0.0001,whole fields
+2022-27,2022,11,False,200,0.0454,whole fields
+2022-28,2022,12,False,200,0.0,whole fields
+2022-29,2022,12,False,200,0.0,whole fields
+2022-30,2022,12,False,198,0.0004,whole fields
+2022-31,2022,12,False,200,0.0,whole fields
+2022-32,2022,13,False,200,0.0094,whole fields
+2022-33,2022,13,False,200,0.0066,whole fields
+2022-34,2022,13,False,200,0.0786,whole fields
+2022-35,2022,13,False,200,0.007,whole fields
+2022-36,2022,13,False,200,0.0276,whole fields
+2022-37,2022,13,False,200,0.0024,whole fields
+2022-38,2022,13,False,200,0.0586,whole fields
+2022-39,2022,13,False,200,0.0032,whole fields
+2022-40,2022,13,False,200,0.0104,whole fields
+2022-41,2022,14,False,200,0.0063,whole fields
+2022-42,2022,14,False,200,0.2037,whole fields
+2022-43,2022,14,False,200,0.0867,whole fields
+2022-44,2022,14,False,200,0.062,whole fields
+2022-45,2022,14,False,34,0.0754,whole fields
+2022-46,2022,15,False,200,0.0,whole fields
+2022-47,2022,15,False,200,0.0001,whole fields
+2023-01,2023,1,False,200,0.0,whole fields
+2023-02,2023,1,False,200,0.0,whole fields
+2023-03,2023,1,False,200,0.0,whole fields
+2023-04,2023,2,False,200,0.0001,whole fields
+2023-05,2023,2,False,200,0.0,whole fields
+2023-06,2023,2,False,138,0.0,whole fields
+2023-07,2023,2,False,200,0.0,whole fields
+2023-08,2023,2,False,34,0.0,whole fields
+2023-09,2023,3,False,200,0.0504,whole fields
+2023-10,2023,3,False,200,0.172,whole fields
+2023-11,2023,3,False,200,0.0676,whole fields
+2023-12,2023,3,False,200,0.1274,whole fields
+2023-13,2023,3,False,200,0.1164,whole fields
+2023-14,2023,3,False,200,0.0237,whole fields
+2023-15,2023,3,False,200,0.0326,whole fields
+2023-16,2023,3,False,200,0.1123,whole fields
+2023-17,2023,3,False,200,0.0973,whole fields
+2023-18,2023,3,False,200,0.0766,whole fields
+2023-19,2023,3,False,200,0.033,whole fields
+2023-20,2023,3,False,200,0.0734,whole fields
+2023-21,2023,3,False,200,0.0367,whole fields
+2023-22,2023,3,False,200,0.2208,whole fields
+2023-23,2023,3,False,200,0.294,whole fields
+2023-24,2023,3,False,200,0.2204,whole fields
+2023-25,2023,3,False,200,0.2112,whole fields
+2023-26,2023,3,False,200,0.2587,whole fields
+2023-27,2023,4,False,200,0.0018,whole fields
+2023-28,2023,4,False,200,0.0008,whole fields
+2023-29,2023,4,False,200,0.0063,whole fields
+2023-30,2023,4,False,200,0.0024,whole fields
+2023-31,2023,4,False,200,0.0052,whole fields
+2023-32,2023,5,True,200,0.0717,whole fields
+2023-33,2023,5,True,200,0.2996,whole fields
+2023-34,2023,6,True,200,0.0295,whole fields
+2023-35,2023,7,True,161,0.5658,whole fields
+2023-36,2023,8,True,200,0.4328,whole fields
+2023-37,2023,9,False,200,0.3486,whole fields
+2023-38,2023,9,False,200,0.0252,whole fields
+2023-39,2023,9,False,200,0.4252,whole fields
+2023-40,2023,10,False,200,0.0094,whole fields
+2023-41,2023,10,False,74,0.0,whole fields
+2023-42,2023,11,False,200,0.0008,whole fields
+2023-43,2023,11,False,200,0.0,whole fields
+2023-44,2023,12,False,200,0.0,whole fields
+2023-45,2023,12,False,200,0.0002,whole fields
+2023-46,2023,12,False,198,0.0008,whole fields
+2023-47,2023,12,False,200,0.0,whole fields
+2024-01,2024,1,False,200,0.0,whole fields
+2024-02,2024,1,False,200,0.0,whole fields
+2024-03,2024,1,False,200,0.0,whole fields
+2024-04,2024,1,False,200,0.0,whole fields
+2024-05,2024,1,False,161,0.0,whole fields
+2024-06,2024,1,False,200,0.0002,whole fields
+2024-07,2024,1,False,200,0.0,whole fields
+2024-08,2024,2,False,200,0.0,whole fields
+2024-09,2024,2,False,200,0.0,whole fields
+2024-10,2024,2,False,200,0.0,whole fields
+2024-11,2024,2,False,200,0.0005,whole fields
+2024-12,2024,3,False,200,0.0051,whole fields
+2024-13,2024,3,False,200,0.136,whole fields
+2024-14,2024,3,False,200,0.1105,whole fields
+2024-15,2024,3,False,200,0.144,whole fields
+2024-16,2024,3,False,200,0.2384,whole fields
+2024-17,2024,3,False,138,0.0507,whole fields
+2024-18,2024,3,False,200,0.0186,whole fields
+2024-19,2024,3,False,200,0.0079,whole fields
+2024-20,2024,3,False,34,0.149,whole fields
+2024-21,2024,3,False,164,0.4673,whole fields
+2024-22,2024,4,False,200,0.0,whole fields
+2024-23,2024,4,False,200,0.0,whole fields
+2024-24,2024,5,True,200,0.0139,whole fields
+2024-25,2024,5,True,200,0.0428,whole fields
+2024-26,2024,5,True,84,0.0226,whole fields
+2024-27,2024,5,True,200,0.0471,whole fields
+2024-28,2024,9,False,200,0.0017,whole fields
+2024-29,2024,9,False,200,0.0046,whole fields
+2024-30,2024,9,False,200,0.0141,whole fields
+2024-31,2024,9,False,200,0.0098,whole fields
+2024-32,2024,9,False,200,0.009,whole fields
+2024-33,2024,9,False,200,0.0002,whole fields
+2024-34,2024,9,False,200,0.0153,whole fields
+2024-35,2024,9,False,200,0.0092,whole fields
+2024-36,2024,10,False,200,0.0,whole fields
+2024-37,2024,10,False,74,0.0,whole fields
+2024-38,2024,11,False,200,0.0416,whole fields
+2024-39,2024,11,False,200,0.0552,whole fields
+2024-40,2024,12,False,200,0.0096,whole fields
+2024-41,2024,12,False,200,0.0,whole fields
+2024-42,2024,12,False,198,0.0,whole fields
+2024-43,2024,12,False,200,0.0,whole fields
+2024-44,2024,16,False,200,0.0001,whole fields
+2024-45,2024,16,False,200,0.0,whole fields
+2024-46,2024,16,False,200,0.0,whole fields
+2024-47,2024,16,False,200,0.0004,whole fields
+2024-48,2024,17,False,200,0.0562,whole fields
+2020-01,2020,1,False,200,0.0001,a new year
+2020-02,2020,1,False,200,0.0002,a new year
+2020-03,2020,1,False,200,0.0001,a new year
+2020-04,2020,1,False,200,0.0,a new year
+2020-05,2020,1,False,200,0.0036,a new year
+2020-06,2020,1,False,200,0.0114,a new year
+2020-07,2020,1,False,200,0.0021,a new year
+2020-08,2020,1,False,200,0.0018,a new year
+2020-09,2020,1,False,171,0.0003,a new year
+2020-10,2020,1,False,198,0.0549,a new year
+2020-11,2020,1,False,200,0.0003,a new year
+2020-12,2020,1,False,200,0.0,a new year
+2020-13,2020,1,False,200,0.0006,a new year
+2020-14,2020,2,False,200,0.0019,a new year
+2020-15,2020,2,False,200,0.0044,a new year
+2020-16,2020,2,False,200,0.0002,a new year
+2020-17,2020,2,False,200,0.003,a new year
+2020-18,2020,2,False,138,0.0028,a new year
+2020-19,2020,2,False,200,0.0072,a new year
+2020-20,2020,2,False,200,0.0,a new year
+2020-21,2020,2,False,200,0.0055,a new year
+2020-22,2020,6,True,200,0.1628,a new year
+2020-23,2020,6,True,76,0.226,a new year
+2020-24,2020,9,False,200,0.0492,a new year
+2020-25,2020,9,False,200,0.0234,a new year
+2020-26,2020,9,False,200,0.1884,a new year
+2020-27,2020,9,False,200,0.0391,a new year
+2020-28,2020,9,False,34,0.0837,a new year
+2020-29,2020,10,False,200,0.0126,a new year
+2020-30,2020,10,False,74,0.0016,a new year
+2020-31,2020,12,False,200,0.0169,a new year
+2020-32,2020,12,False,200,0.0226,a new year
+2020-33,2020,12,False,198,0.0003,a new year
+2020-34,2020,12,False,200,0.0321,a new year
+2020-35,2020,13,False,200,0.0692,a new year
+2020-36,2020,13,False,200,0.0378,a new year
+2020-37,2020,13,False,200,0.0515,a new year
+2020-38,2020,13,False,200,0.0171,a new year
+2020-39,2020,13,False,200,0.0469,a new year
+2020-40,2020,13,False,200,0.0568,a new year
+2020-41,2020,14,False,200,0.0588,a new year
+2020-42,2020,14,False,200,0.0341,a new year
+2020-43,2020,14,False,200,0.034,a new year
+2020-44,2020,14,False,200,0.1366,a new year
+2020-45,2020,15,False,200,0.0,a new year
+2020-46,2020,15,False,200,0.0001,a new year
+2020-47,2020,15,False,200,0.0004,a new year
+2020-48,2020,15,False,161,0.0,a new year
+2020-49,2020,15,False,200,0.0,a new year
+2020-50,2020,15,False,200,0.0011,a new year
+2020-51,2020,16,False,200,0.0282,a new year
+2021-01,2021,1,False,200,0.0,a new year
+2021-02,2021,1,False,161,0.1373,a new year
+2021-03,2021,1,False,200,0.0,a new year
+2021-04,2021,1,False,200,0.0,a new year
+2021-05,2021,2,False,200,0.0079,a new year
+2021-06,2021,2,False,200,0.052,a new year
+2021-07,2021,2,False,200,0.0014,a new year
+2021-08,2021,2,False,200,0.1066,a new year
+2021-09,2021,2,False,200,0.0028,a new year
+2021-10,2021,2,False,200,0.1408,a new year
+2021-11,2021,2,False,138,0.0076,a new year
+2021-12,2021,2,False,200,0.0212,a new year
+2021-13,2021,2,False,34,0.0122,a new year
+2021-14,2021,3,False,200,0.0106,a new year
+2021-15,2021,3,False,200,0.0012,a new year
+2021-16,2021,3,False,200,0.0188,a new year
+2021-17,2021,3,False,200,0.025,a new year
+2021-18,2021,3,False,200,0.2474,a new year
+2021-19,2021,3,False,200,0.2898,a new year
+2021-20,2021,3,False,200,0.4435,a new year
+2021-21,2021,4,False,200,0.018,a new year
+2021-22,2021,5,True,128,0.0147,a new year
+2021-23,2021,5,True,48,0.2826,a new year
+2021-24,2021,9,False,200,0.0017,a new year
+2021-25,2021,9,False,200,0.0314,a new year
+2021-26,2021,9,False,200,0.0484,a new year
+2021-27,2021,9,False,171,0.4375,a new year
+2021-28,2021,9,False,198,0.4103,a new year
+2021-29,2021,9,False,200,0.0741,a new year
+2021-30,2021,9,False,200,0.2454,a new year
+2021-31,2021,9,False,200,0.1381,a new year
+2021-32,2021,10,False,200,0.0,a new year
+2021-33,2021,10,False,74,0.0,a new year
+2021-34,2021,11,False,200,0.1523,a new year
+2021-35,2021,12,False,200,0.0,a new year
+2021-36,2021,12,False,200,0.0,a new year
+2021-37,2021,12,False,198,0.0,a new year
+2021-38,2021,12,False,200,0.0,a new year
+2021-39,2021,13,False,200,0.0098,a new year
+2021-40,2021,13,False,200,0.021,a new year
+2021-41,2021,13,False,200,0.0136,a new year
+2021-42,2021,13,False,200,0.0062,a new year
+2021-43,2021,13,False,200,0.0204,a new year
+2021-44,2021,13,False,200,0.0373,a new year
+2021-45,2021,13,False,200,0.016,a new year
+2021-46,2021,15,False,200,0.0,a new year
+2021-47,2021,15,False,200,0.0,a new year
+2021-48,2021,15,False,200,0.0,a new year
+2021-49,2021,15,False,200,0.0004,a new year
+2021-50,2021,16,False,200,0.0,a new year
+2021-51,2021,16,False,200,0.0,a new year
+2021-52,2021,16,False,200,0.0085,a new year
+2021-53,2021,16,False,200,0.0117,a new year
+2022-01,2022,1,False,200,0.0,a new year
+2022-02,2022,1,False,200,0.0,a new year
+2022-03,2022,1,False,200,0.0,a new year
+2022-04,2022,1,False,200,0.0,a new year
+2022-05,2022,1,False,161,0.0,a new year
+2022-06,2022,1,False,200,0.0,a new year
+2022-07,2022,1,False,200,0.0,a new year
+2022-08,2022,1,False,138,0.0,a new year
+2022-09,2022,2,False,200,0.0001,a new year
+2022-10,2022,3,False,200,0.0002,a new year
+2022-11,2022,3,False,200,0.0509,a new year
+2022-12,2022,3,False,200,0.2678,a new year
+2022-13,2022,3,False,200,0.0674,a new year
+2022-14,2022,3,False,200,0.0156,a new year
+2022-15,2022,3,False,200,0.0936,a new year
+2022-16,2022,3,False,200,0.0056,a new year
+2022-17,2022,3,False,200,0.1012,a new year
+2022-18,2022,3,False,200,0.067,a new year
+2022-19,2022,4,False,200,0.0066,a new year
+2022-20,2022,5,True,200,0.1332,a new year
+2022-21,2022,9,False,200,0.0453,a new year
+2022-22,2022,9,False,200,0.0416,a new year
+2022-23,2022,9,False,200,0.0195,a new year
+2022-24,2022,9,False,200,0.0844,a new year
+2022-25,2022,10,False,200,0.0041,a new year
+2022-26,2022,10,False,74,0.0001,a new year
+2022-27,2022,11,False,200,0.0868,a new year
+2022-28,2022,12,False,200,0.0,a new year
+2022-29,2022,12,False,200,0.0001,a new year
+2022-30,2022,12,False,198,0.0,a new year
+2022-31,2022,12,False,200,0.0,a new year
+2022-32,2022,13,False,200,0.0148,a new year
+2022-33,2022,13,False,200,0.1064,a new year
+2022-34,2022,13,False,200,0.1883,a new year
+2022-35,2022,13,False,200,0.0306,a new year
+2022-36,2022,13,False,200,0.1282,a new year
+2022-37,2022,13,False,200,0.0067,a new year
+2022-38,2022,13,False,200,0.0883,a new year
+2022-39,2022,13,False,200,0.0087,a new year
+2022-40,2022,13,False,200,0.0354,a new year
+2022-41,2022,14,False,200,0.182,a new year
+2022-42,2022,14,False,200,0.2028,a new year
+2022-43,2022,14,False,200,0.1322,a new year
+2022-44,2022,14,False,200,0.0559,a new year
+2022-45,2022,14,False,34,0.1875,a new year
+2022-46,2022,15,False,200,0.0,a new year
+2022-47,2022,15,False,200,0.0,a new year
+2023-01,2023,1,False,200,0.0,a new year
+2023-02,2023,1,False,200,0.0,a new year
+2023-03,2023,1,False,200,0.0,a new year
+2023-04,2023,2,False,200,0.0,a new year
+2023-05,2023,2,False,200,0.0,a new year
+2023-06,2023,2,False,138,0.0,a new year
+2023-07,2023,2,False,200,0.0,a new year
+2023-08,2023,2,False,34,0.0,a new year
+2023-09,2023,3,False,200,0.0655,a new year
+2023-10,2023,3,False,200,0.041,a new year
+2023-11,2023,3,False,200,0.068,a new year
+2023-12,2023,3,False,200,0.1224,a new year
+2023-13,2023,3,False,200,0.0664,a new year
+2023-14,2023,3,False,200,0.0732,a new year
+2023-15,2023,3,False,200,0.0563,a new year
+2023-16,2023,3,False,200,0.1846,a new year
+2023-17,2023,3,False,200,0.1584,a new year
+2023-18,2023,3,False,200,0.1154,a new year
+2023-19,2023,3,False,200,0.0446,a new year
+2023-20,2023,3,False,200,0.0962,a new year
+2023-21,2023,3,False,200,0.1396,a new year
+2023-22,2023,3,False,200,0.1276,a new year
+2023-23,2023,3,False,200,0.1457,a new year
+2023-24,2023,3,False,200,0.2123,a new year
+2023-25,2023,3,False,200,0.146,a new year
+2023-26,2023,3,False,200,0.1761,a new year
+2023-27,2023,4,False,200,0.007,a new year
+2023-28,2023,4,False,200,0.0036,a new year
+2023-29,2023,4,False,200,0.0074,a new year
+2023-30,2023,4,False,200,0.0073,a new year
+2023-31,2023,4,False,200,0.0058,a new year
+2023-32,2023,5,True,200,0.1722,a new year
+2023-33,2023,5,True,200,0.2183,a new year
+2023-34,2023,6,True,200,0.3057,a new year
+2023-35,2023,7,True,161,0.2407,a new year
+2023-36,2023,8,True,200,0.3082,a new year
+2023-37,2023,9,False,200,0.1119,a new year
+2023-38,2023,9,False,200,0.0798,a new year
+2023-39,2023,9,False,200,0.2472,a new year
+2023-40,2023,10,False,200,0.0086,a new year
+2023-41,2023,10,False,74,0.0002,a new year
+2023-42,2023,11,False,200,0.0006,a new year
+2023-43,2023,11,False,200,0.0,a new year
+2023-44,2023,12,False,200,0.0,a new year
+2023-45,2023,12,False,200,0.0002,a new year
+2023-46,2023,12,False,198,0.0005,a new year
+2023-47,2023,12,False,200,0.0,a new year
+2024-01,2024,1,False,200,0.0,a new year
+2024-02,2024,1,False,200,0.0,a new year
+2024-03,2024,1,False,200,0.0,a new year
+2024-04,2024,1,False,200,0.0,a new year
+2024-05,2024,1,False,161,0.0,a new year
+2024-06,2024,1,False,200,0.0001,a new year
+2024-07,2024,1,False,200,0.0,a new year
+2024-08,2024,2,False,200,0.0,a new year
+2024-09,2024,2,False,200,0.0,a new year
+2024-10,2024,2,False,200,0.0,a new year
+2024-11,2024,2,False,200,0.0046,a new year
+2024-12,2024,3,False,200,0.0023,a new year
+2024-13,2024,3,False,200,0.0712,a new year
+2024-14,2024,3,False,200,0.053,a new year
+2024-15,2024,3,False,200,0.0373,a new year
+2024-16,2024,3,False,200,0.0654,a new year
+2024-17,2024,3,False,138,0.0412,a new year
+2024-18,2024,3,False,200,0.0242,a new year
+2024-19,2024,3,False,200,0.0097,a new year
+2024-20,2024,3,False,34,0.0031,a new year
+2024-21,2024,3,False,164,0.0345,a new year
+2024-22,2024,4,False,200,0.0056,a new year
+2024-23,2024,4,False,200,0.0045,a new year
+2024-24,2024,5,True,200,0.041,a new year
+2024-25,2024,5,True,200,0.0398,a new year
+2024-26,2024,5,True,84,0.0282,a new year
+2024-27,2024,5,True,200,0.0457,a new year
+2024-28,2024,9,False,200,0.0036,a new year
+2024-29,2024,9,False,200,0.0022,a new year
+2024-30,2024,9,False,200,0.0076,a new year
+2024-31,2024,9,False,200,0.0164,a new year
+2024-32,2024,9,False,200,0.0368,a new year
+2024-33,2024,9,False,200,0.0476,a new year
+2024-34,2024,9,False,200,0.0614,a new year
+2024-35,2024,9,False,200,0.0042,a new year
+2024-36,2024,10,False,200,0.0,a new year
+2024-37,2024,10,False,74,0.0,a new year
+2024-38,2024,11,False,200,0.0756,a new year
+2024-39,2024,11,False,200,0.0228,a new year
+2024-40,2024,12,False,200,0.0075,a new year
+2024-41,2024,12,False,200,0.0,a new year
+2024-42,2024,12,False,198,0.0003,a new year
+2024-43,2024,12,False,200,0.0001,a new year
+2024-44,2024,16,False,200,0.0001,a new year
+2024-45,2024,16,False,200,0.0008,a new year
+2024-46,2024,16,False,200,0.0,a new year
+2024-47,2024,16,False,200,0.0035,a new year
+2024-48,2024,17,False,200,0.0127,a new year

@@ -1,40 +1,26 @@
-# Operating System Files
-.DS_Store
-Thumbs.db
-
-# MATLAB
-*.asv
-Matlab.mat
-Matlab/*.mat
-!Matlab/labels.mat # Keep specific input file
+# Satellite images, field outlines and pixel tables stay out of the repository
+*.zip
+*.tif
+*.tiff
+*.mat
+*.parquet
+*.shp
+*.shx
+*.dbf
+images/
+data/
 
 # Python
 __pycache__/
 *.py[cod]
+.pytest_cache/
 .venv/
 venv/
-env/
 
-# Jupyter Notebook
+# Editors and systems
 .ipynb_checkpoints/
-.spyproject/
 .idea/
-
-# Large Data Files & Folders / Processed Data
-# Ignore specific large files at the root
-*.zip
-S1_GLCM_textures_fullsize.tif
-S2_1p25m_B04.tif
-S2B_MSIL2A_20230523T091559_N0509_R093_T35TLL_20230523T105450_resampled.tif
-
-# Ignore data/output directories
-common_res/
-processed-X/
-experiments/
-Sentinel-1/
-Sentinel-2/
-Sentinel-2_new/
-
-# Backups
-*backup*/
-* - backup/
+.vscode/
+.DS_Store
+Thumbs.db
+*.asv
